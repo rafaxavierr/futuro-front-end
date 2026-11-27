@@ -1,0 +1,13 @@
+:root {
+  --cor-primaria: #4f46e5;
+  --cor-fundo: #f8fafc;
+  --cor-texto: #0f172a;
+  --espaco: 1rem;
+  --raio: 10px;
+}
+
+body { font-family: Arial, sans-serif; margin: 0; background: var(--cor-fundo); color: var(--cor-texto); }
+header { background: var(--cor-primaria); color: #fff; padding: var(--espaco) calc(var(--espaco) * 2); }
+main { padding: calc(var(--espaco) * 2); }
+.btn { background: var(--cor-primaria); color: #fff; border: 0; padding: var(--espaco); border-radius: var(--raio); cursor: pointer; }
+.card { margin-top: var(--espaco); padding: var(--espaco); border: 2px solid var(--cor-primaria); border-radius: var(--raio); }

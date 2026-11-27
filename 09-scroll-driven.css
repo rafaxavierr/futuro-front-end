@@ -1,0 +1,27 @@
+body { font-family: Arial, sans-serif; padding: 2rem; max-width: 700px; margin: auto; }
+
+/* Barra de leitura: progresso = rolagem da página */
+.barra-leitura {
+  position: fixed; top: 0; left: 0; height: 6px; width: 100%;
+  background: #4f46e5;
+  transform-origin: left;
+  animation: crescer linear;
+  animation-timeline: scroll(root block);
+}
+@keyframes crescer {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+
+/* Elementos surgindo: progresso = posição do elemento na tela */
+.reveal {
+  margin: 40vh 0; padding: 2rem; border-radius: 14px;
+  background: #e0e7ff;
+  animation: surgir linear both;
+  animation-timeline: view();
+  animation-range: entry 0% cover 40%;
+}
+@keyframes surgir {
+  from { opacity: 0; transform: translateY(60px) scale(.9); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tópico 2 - Elemento dialog</title>
+  <link rel="stylesheet" href="02-dialog.css">
+</head>
+<body>
+  <h1>Elemento &lt;dialog&gt; nativo</h1>
+  <p>O foco do teclado fica preso dentro da janela e a tecla Esc fecha o modal.</p>
+
+  <!-- command/commandfor: abre o modal sem nenhuma linha de JavaScript -->
+  <button command="show-modal" commandfor="janela-modal">Abrir modal</button>
+
+  <dialog id="janela-modal">
+    <h2>Confirmar ação</h2>
+    <p>Deseja realmente continuar?</p>
+    <form method="dialog">
+      <button value="cancelar">Cancelar</button>
+      <button value="ok">Confirmar</button>
+    </form>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,28 @@
+body { font-family: Arial, sans-serif; padding: 2rem; }
+button { padding: .6rem 1.2rem; border: 0; border-radius: 8px; background: #4f46e5; color: #fff; cursor: pointer; }
+
+#aviso {
+  border: 0; border-radius: 14px; padding: 1.5rem 2rem;
+  box-shadow: 0 10px 40px rgba(0,0,0,.3);
+
+  /* estado final quando fechado (display: none) */
+  opacity: 0;
+  transform: scale(.8) translateY(20px);
+  transition:
+    opacity .5s,
+    transform .5s,
+    display .5s allow-discrete,
+    overlay .5s allow-discrete;
+}
+/* estado aberto */
+#aviso:popover-open {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+/* estado de partida: de onde a animação começa quando o elemento aparece */
+@starting-style {
+  #aviso:popover-open {
+    opacity: 0;
+    transform: scale(.8) translateY(20px);
+  }
+}

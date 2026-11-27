@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; padding: 2rem; }
+.plano {
+  display: block; margin-bottom: .8rem; padding: 1rem;
+  border: 2px solid #cbd5e1; border-radius: 10px; cursor: pointer;
+  transition: .2s;
+}
+/* Estiliza o PAI (.plano) se ele TIVER um checkbox marcado */
+.plano:has(input:checked) {
+  border-color: #22c55e;
+  background: #dcfce7;
+}

@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; padding: 2rem; }
+textarea {
+  field-sizing: content;   /* o tamanho acompanha o conteúdo */
+  min-height: 3rem;
+  max-height: 15rem;
+  min-width: 250px;
+  max-width: 100%;
+  padding: .7rem; font-size: 1rem;
+  border: 2px solid #4f46e5; border-radius: 8px;
+}
